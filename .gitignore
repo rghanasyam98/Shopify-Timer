@@ -1,0 +1,31 @@
+node_modules
+.DS_Store
+
+/.cache
+/build
+/app/build
+/public/build/
+/public/_dev
+/app/public/build
+
+.env
+.env.*
+
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+/extensions/*/dist
+
+# Built widget bundle (regenerated on each build)
+/extensions/countdown-timer-widget/assets/widget.js
+/extensions/countdown-timer-widget/assets/widget.css
+
+# Ignore shopify files created during app dev
+.shopify/*
+.shopify.lock
+
+# Playwright artifacts
+.playwright-mcp/
+*.png
+!docs/*.png

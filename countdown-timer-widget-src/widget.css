@@ -1,0 +1,14 @@
+.shpy-countdown {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+    sans-serif;
+  text-align: center;
+}
+
+@keyframes shpy-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.55; transform: scale(1.04); }
+}
+
+.shpy-cells.shpy-pulse {
+  animation: shpy-pulse 1s ease-in-out infinite;
+}
